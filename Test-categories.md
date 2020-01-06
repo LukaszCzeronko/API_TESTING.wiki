@@ -1,5 +1,5 @@
-## Test steps
-In our project we are using agile software development. As a help in development in our project we divide it into 3 steps: epic, feature, story. Our test have this structure: 
+## Test categories
+In our project we are using agile software development structure. As a help in development in our project we divide it into 3 categories: epic, feature, story. Our tests have following structure: 
 >Epic
 
 **Security testing**
@@ -11,9 +11,9 @@ Test if only correct login data give us access to site.
 
 Test all possible HTTP methods: GET, HEAD, POST, PUT, DELETE, CONNECT, OPTIONS, TRACE, PATCH.
 
-**Authentications tests**
+**Authentication tests**
 
-Test all possible variations of app_id, app_code and product to test that authentications goes as we intend.
+Test all possible variations of app_id, app_code and product to test that authentication goes as we intend.
 
 ***
 >Epic
@@ -30,15 +30,15 @@ Test if different size of letter affect response of web service.
 
 **Query name sensitiveness tests**
 
-Test uppercase and lowercase size in query name fonts.
+Test uppercase and lowercase size in query parameter name fonts.
 
 **Query value sensitiveness tests**
 
-Test uppercase and lowercase size in query value fonts.
+Test uppercase and lowercase size in query parameter value fonts.
 
 >Feature
 
-**Allowed values tests**
+**Supported query parameters values tests**
 
 Test if values of query parameters are supported
 
