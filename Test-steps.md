@@ -1,5 +1,5 @@
 ## Test steps
-In our project we are using agile software development. As a help in development in our project we divide it into 3 steps: epic, feature, story. Our Test have this structure: 
+In our project we are using agile software development. As a help in development in our project we divide it into 3 steps: epic, feature, story. Our test have this structure: 
 >Epic
 
 **Security testing**
